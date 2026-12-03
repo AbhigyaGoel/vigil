@@ -2,7 +2,7 @@
 "yield_since": "2026-10-05",
 "yield": {
 "discovered_boards": {
-"scanned": 10788493,
+"scanned": 10789261,
 "A": 36,
 "B": 63
 },
@@ -57,7 +57,7 @@
 "B": 63
 },
 "workday:Zebra": {
-"scanned": 293976,
+"scanned": 293990,
 "A": 1,
 "B": 6
 },
@@ -67,24 +67,23 @@
 "B": 12
 },
 "listings_feed": {
-"scanned": 112046307,
+"scanned": 112053958,
 "A": 1099,
 "B": 2115
 },
 "markdown_source": {
-"scanned": 91980315,
+"scanned": 91986415,
 "A": 857,
 "B": 792
 },
 "atom_feed": {
-"scanned": 1682400,
+"scanned": 1682500,
 "A": 0,
 "B": 60
 }
 },
 "config_hash": "15ff83157c6450ec",
 "season_rates": [
-0.9991,
 1.0,
 1.0,
 1.0,
@@ -131,6 +130,7 @@
 1.0,
 1.0,
 1.0,
-0.9965
+0.9965,
+1.0
 ]
 }
