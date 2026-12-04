@@ -2,7 +2,7 @@
 "yield_since": "2026-10-05",
 "yield": {
 "discovered_boards": {
-"scanned": 11213136,
+"scanned": 11213970,
 "A": 38,
 "B": 64
 },
@@ -32,9 +32,9 @@
 "B": 57
 },
 "workday:Applied Materials": {
-"scanned": 3388046,
+"scanned": 3388106,
 "A": 19,
-"B": 37
+"B": 38
 },
 "workday:Marvell": {
 "scanned": 1576214,
@@ -67,24 +67,23 @@
 "B": 12
 },
 "listings_feed": {
-"scanned": 116059405,
+"scanned": 116066813,
 "A": 1112,
 "B": 2125
 },
 "markdown_source": {
-"scanned": 95289364,
+"scanned": 95295703,
 "A": 878,
 "B": 812
 },
 "atom_feed": {
-"scanned": 1735100,
+"scanned": 1735200,
 "A": 0,
 "B": 62
 }
 },
 "config_hash": "15ff83157c6450ec",
 "season_rates": [
-1.0,
 1.0,
 1.0,
 1.0,
@@ -131,6 +130,7 @@
 1.0,
 1.0,
 1.0,
-1.0
+1.0,
+0.9991
 ]
 }
