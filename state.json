@@ -2,12 +2,12 @@
 "yield_since": "2026-10-05",
 "yield": {
 "discovered_boards": {
-"scanned": 12162341,
+"scanned": 12163188,
 "A": 39,
 "B": 64
 },
 "workday:NVIDIA": {
-"scanned": 4275238,
+"scanned": 4275338,
 "A": 34,
 "B": 51
 },
@@ -17,7 +17,7 @@
 "B": 72
 },
 "workday:Analog Devices": {
-"scanned": 1028918,
+"scanned": 1029002,
 "A": 10,
 "B": 105
 },
@@ -42,12 +42,12 @@
 "B": 207
 },
 "workday:Caterpillar": {
-"scanned": 1018701,
+"scanned": 1018746,
 "A": 3,
 "B": 3
 },
 "workday:Boston Dynamics": {
-"scanned": 201252,
+"scanned": 201263,
 "A": 0,
 "B": 1
 },
@@ -57,34 +57,33 @@
 "B": 63
 },
 "workday:Zebra": {
-"scanned": 312645,
+"scanned": 312661,
 "A": 3,
 "B": 6
 },
 "workday:Trimble": {
-"scanned": 240318,
+"scanned": 240335,
 "A": 6,
-"B": 12
+"B": 13
 },
 "listings_feed": {
-"scanned": 124696188,
+"scanned": 124703891,
 "A": 1130,
 "B": 2160
 },
 "markdown_source": {
-"scanned": 102563860,
+"scanned": 102570398,
 "A": 897,
 "B": 834
 },
 "atom_feed": {
-"scanned": 1847400,
+"scanned": 1847500,
 "A": 0,
 "B": 62
 }
 },
 "config_hash": "15ff83157c6450ec",
 "season_rates": [
-1.0,
 1.0,
 1.0,
 1.0,
@@ -131,6 +130,7 @@
 1.0,
 1.0,
 1.0,
-1.0
+1.0,
+0.9991
 ]
 }
