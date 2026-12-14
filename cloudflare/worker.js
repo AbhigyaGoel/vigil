@@ -39,6 +39,11 @@ async function getConfig(env) {
   if (cfgCache.cfg && Date.now() - cfgCache.at < 300_000) return cfgCache.cfg;
   const url = env.CONFIG_URL || "https://raw.githubusercontent.com/AbhigyaGoel/vigil/master/config.json";
   const cfg = await (await fetch(url, { headers: UA })).json();
+  // Private overrides (real resume_fit rows) from a worker secret, never the public repo.
+  if (env.PRIVATE_CONFIG) {
+    try { Object.assign(cfg, JSON.parse(env.PRIVATE_CONFIG)); }
+    catch (e) { console.log(`ERROR PRIVATE_CONFIG is not valid JSON: ${e.message}`); }
+  }
   cfgCache = { at: Date.now(), cfg };
   return cfg;
 }

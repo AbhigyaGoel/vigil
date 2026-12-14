@@ -53,6 +53,10 @@ def load_config():
     local = ROOT / "config.local.json"
     if local.exists():
         cfg.update(json.loads(local.read_text(encoding="utf-8-sig")))
+    # Private overrides (e.g. real resume_fit rows) from a secret, so they never
+    # live in this public repo. JSON object merged over config.json.
+    if os.environ.get("VIGIL_PRIVATE_CONFIG"):
+        cfg.update(json.loads(os.environ["VIGIL_PRIVATE_CONFIG"]))
     if os.environ.get("NTFY_TOPIC"):
         cfg["ntfy_topic"] = os.environ["NTFY_TOPIC"]
     if os.environ.get("NTFY_TOKEN"):   # per-account quota instead of the shared-IP one

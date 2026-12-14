@@ -7,3 +7,11 @@ cloudflare/.wrangler/
 .claude/
 rejects.json
 pending_tierb.json
+
+# Personal data never goes in this public template repo
+*.pdf
+*.docx
+*resume*
+!fit.py
+*facts*
+AUTOSUBMIT*

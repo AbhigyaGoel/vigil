@@ -1,9 +1,13 @@
 // JS side of the parity test. `node cloudflare/parity.mjs` (also run by test_parity.py).
-import { readFileSync } from "node:fs";
+import { readFileSync, existsSync } from "node:fs";
 import { makeFilters, curatedInstant, hardMismatch, curatedRelevant, extractPay, isBigCo } from "./filters.mjs";
 import { fmtPay, fmtDate, fmtFound, ghPay, leverPay, ashbyPay } from "./display.mjs";
 
-const cfg = JSON.parse(readFileSync(new URL("../config.json", import.meta.url)));
+const cfg = JSON.parse(readFileSync(new URL("../config.json", import.meta.url), "utf8").replace(/^﻿/, ""));
+// Same overlay as watch.py: config.local.json, then VIGIL_PRIVATE_CONFIG.
+const localUrl = new URL("../config.local.json", import.meta.url);
+if (existsSync(localUrl)) Object.assign(cfg, JSON.parse(readFileSync(localUrl, "utf8").replace(/^﻿/, "")));
+if (process.env.VIGIL_PRIVATE_CONFIG) Object.assign(cfg, JSON.parse(process.env.VIGIL_PRIVATE_CONFIG));
 const cases = JSON.parse(readFileSync(new URL("./parity_cases.json", import.meta.url)));
 const f = makeFilters(cfg);
 let fail = 0;
