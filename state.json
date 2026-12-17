@@ -2,7 +2,7 @@
 "yield_since": "2026-10-05",
 "yield": {
 "discovered_boards": {
-"scanned": 14494704,
+"scanned": 14495591,
 "A": 39,
 "B": 66
 },
@@ -17,9 +17,9 @@
 "B": 74
 },
 "workday:Analog Devices": {
-"scanned": 1035777,
+"scanned": 1035797,
 "A": 11,
-"B": 109
+"B": 110
 },
 "workday:KLA": {
 "scanned": 704391,
@@ -67,24 +67,23 @@
 "B": 14
 },
 "listings_feed": {
-"scanned": 145117513,
+"scanned": 145125539,
 "A": 1189,
 "B": 2255
 },
 "markdown_source": {
-"scanned": 119837494,
+"scanned": 119844215,
 "A": 917,
 "B": 845
 },
 "atom_feed": {
-"scanned": 2109300,
+"scanned": 2109400,
 "A": 0,
 "B": 65
 }
 },
 "config_hash": "15ff83157c6450ec",
 "season_rates": [
-1.0,
 1.0,
 1.0,
 1.0,
@@ -131,6 +130,7 @@
 1.0,
 1.0,
 1.0,
-1.0
+1.0,
+0.999
 ]
 }
