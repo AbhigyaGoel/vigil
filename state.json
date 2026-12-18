@@ -2,7 +2,7 @@
 "yield_since": "2026-10-05",
 "yield": {
 "discovered_boards": {
-"scanned": 14797199,
+"scanned": 14798091,
 "A": 39,
 "B": 66
 },
@@ -47,9 +47,9 @@
 "B": 3
 },
 "workday:Boston Dynamics": {
-"scanned": 201757,
-"A": 0,
-"B": 3
+"scanned": 201772,
+"A": 3,
+"B": 4
 },
 "workday:NXP": {
 "scanned": 1075240,
@@ -67,24 +67,23 @@
 "B": 14
 },
 "listings_feed": {
-"scanned": 147853508,
+"scanned": 147861554,
 "A": 1201,
 "B": 2265
 },
 "markdown_source": {
-"scanned": 122124052,
+"scanned": 122130778,
 "A": 917,
 "B": 845
 },
 "atom_feed": {
-"scanned": 2143300,
+"scanned": 2143400,
 "A": 0,
 "B": 66
 }
 },
 "config_hash": "15ff83157c6450ec",
 "season_rates": [
-1.0,
 1.0,
 1.0,
 1.0,
@@ -131,6 +130,7 @@
 1.0,
 1.0,
 1.0,
-1.0
+1.0,
+0.9958
 ]
 }
